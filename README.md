@@ -12,14 +12,12 @@ This repository contains the **R Shiny web application** implementation of Clade
 
 ### Publication
 
-**CladeOScope: functional interactions through the prism of clade-wise co-evolution**  
-Tomer Tsaban†, Doron Stupp†, Dana Sherill-Rofe, Idit Bloch, Elad Sharon, Ora Schueler-Furman, Reuven Wiener and Yuval Tabach*
+**CladeOScope-GSA: Revealing Evolutionary Associations Across Gene Sets**  
+Maya Braun†, Idit Bloch†, Dana Sherill-Rofe, Christina Canavati, Elad Sharon, and Yuval Tabach†*
 
-†. These authors contributed equally  
-\*. Correspondence: YuvalTab@ekmd.huji.ac.il
-
-*NAR Genomics and Bioinformatics*, Volume 3, Issue 2, April 2021  
-DOI: [10.1093/nargab/lqab024](https://doi.org/10.1093/nargab/lqab024)
+1   Department of Developmental Biology and Cancer Research, Institute for Medical Research Israel-Canada, Hebrew University of Jerusalem, Jerusalem, 9112102, Israel  
+†   These authors contributed equally  
+\*  Correspondence: yuvaltab@ekmd.huji.ac.il
 
 ---
 
@@ -59,17 +57,6 @@ CladeOScope predicts functional gene interactions by:
 ├── docs/                    # Algorithm documentation
 └── .gitignore
 ```
-
-### Large Data Files (Not Included)
-
-The following large data files must be downloaded separately:
-
-- `data/gene_score_bins/` - Pre-computed gene pair scores (100+ CSV files, ~500MB total)
-- `data/Homo_sapiens_NPP_*` - Normalized phylogenetic profiles
-- `data/Homo_sapiens_LPP_*` - Log-transformed phylogenetic profiles
-- `data/*.rds` - R binary data files
-
-**Data availability**: See `docs/DATA_FORMAT.md` for download instructions and file specifications.
 
 ---
 
@@ -208,17 +195,12 @@ See `docs/CALCULATIONS.md` for detailed formulas and pseudocode.
 When using this software, please cite:
 
 ```bibtex
-@article{Tsaban_2021,
-    doi = {10.1093/nargab/lqab024},
-    url = {https://doi.org/10.1093/nargab/lqab024},
-    year = 2021,
-    month = {apr},
-    publisher = {Oxford University Press ({OUP})},
-    volume = {3},
-    number = {2},
-    author = {Tomer Tsaban and Doron Stupp and Dana Sherill-Rofe and Idit Bloch and Elad Sharon and Ora Schueler-Furman and Reuven Wiener and Yuval Tabach},
-    title = {{CladeOScope}: functional interactions through the prism of clade-wise co-evolution},
-    journal = {{NAR} Genomics and Bioinformatics}
+@article{Braun_CladeOScope_GSA,
+    author = {Maya Braun and Idit Bloch and Dana Sherill-Rofe and Christina Canavati and Elad Sharon and Yuval Tabach},
+    title = {{CladeOScope-GSA}: Revealing Evolutionary Associations Across Gene Sets},
+    journal = {[Journal to be added]},
+    year = {[Year to be added]},
+    note = {Department of Developmental Biology and Cancer Research, Institute for Medical Research Israel-Canada, Hebrew University of Jerusalem, Jerusalem, 9112102, Israel}
 }
 ```
 
