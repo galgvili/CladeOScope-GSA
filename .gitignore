@@ -4,6 +4,7 @@ data/*.rds
 data/Homo_sapiens_NPP_*
 data/Homo_sapiens_LPP_*
 data/all_clades_for_random_*.rds
+data/complete_rnd_sig_db_*.csv
 
 # R files
 .Rhistory
