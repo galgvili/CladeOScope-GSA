@@ -1,0 +1,24 @@
+# Large data files - download separately
+data/gene_score_bins/
+data/*.rds
+data/Homo_sapiens_NPP_*
+data/Homo_sapiens_LPP_*
+data/all_clades_for_random_*.rds
+
+# R files
+.Rhistory
+.RData
+.Rproj.user
+*.Rproj
+
+# System files
+.DS_Store
+Thumbs.db
+*~
+
+# Shiny deployment
+rsconnect/
+
+# Temporary files
+*.log
+*.tmp
